@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=1.4
+pydantic>=2.0
+email-validator
+python-multipart
